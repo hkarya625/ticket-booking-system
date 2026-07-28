@@ -18,6 +18,7 @@ This project implements the backend for a multi-role event ticketing platform, s
 
 ## 🧰 Tech Stack
 
+- **Java**
 - **Spring Boot**
 - **Spring Security** (role-based authorization)
 - **Spring Data JPA**
